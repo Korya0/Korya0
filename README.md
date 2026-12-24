@@ -3,8 +3,7 @@
 <br><br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoudk25/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-FF4B4B?style=for-the-badge&logo=notion&logoColor=white)](https://korya0.github.io/portfolio)
-[![Resume](https://img.shields.io/badge/RESUME-00C853?style=for-the-badge&logo=google-drive&logoColor=white)](https://rebrand.ly/MahmoudCV)
+[![Resume](https://img.shields.io/badge/RESUME-00C853?style=for-the-badge&logo=github&logoColor=white)](https://korya0.github.io/portfolio/cv.pdf)
 
 </div>
 
@@ -17,7 +16,7 @@
 
 - 🎓 **B.Sc. @ HIMIT**: Currently pursuing my degree in Computer Science (Expected 2026).
 
-- 🏆 **NTI Alumnus**: Achieved a **perfect score of 100/100** in the Flutter Developer Internship at the National Telecommunication Institute. [**Certificate**](https://drive.google.com/file/d/1DiA9E64teOhpFkgzaA5GjxVm2P1-udQ-/view?usp=sharing)
+- 🏆 **NTI Alumnus**: Achieved a **perfect score of 100/100** in the Flutter Developer Internship at the National Telecommunication Institute. [**Certificate**](https://korya0.github.io/portfolio/nti-certificate.pdf)
 
 - 🎮 **Imposter Creator**: Developed a high-performance, custom-UI social deduction game focused on smooth 60 FPS animations and optimized memory management. **[Check it live](https://imposter-psi-rouge.vercel.app/)** 🚀
 
