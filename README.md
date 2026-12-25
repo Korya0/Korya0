@@ -3,7 +3,7 @@
 <br><br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoudk25/)
-[![Resume](https://img.shields.io/badge/RESUME-00C853?style=for-the-badge&logo=github&logoColor=white)](https://korya0.github.io/portfolio/cv.pdf)
+[![Resume](https://img.shields.io/badge/RESUME-00C853?style=for-the-badge&logo=github&logoColor=white)](https://korya0.github.io/professional-profile/CV/Mahmoud_Mohamed_Flutter_CV.pdf)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 - 🎓 **B.Sc. @ HIMIT**: Currently pursuing my degree in Computer Science (Expected 2026).
 
-- 🏆 **NTI Alumnus**: Achieved a **perfect score of 100/100** in the Flutter Developer Internship at the National Telecommunication Institute. [**Certificate**](https://korya0.github.io/portfolio/nti-certificate.pdf)
+- 🏆 **NTI Alumnus**: Achieved a **perfect score of 100/100** in the Flutter Developer Internship at the National Telecommunication Institute. [**Certificate**](https://korya0.github.io/professional-profile/Certificates/NTI-Mobile-App-Development.pdf)
 
 - 🎮 **Imposter Creator**: Developed a high-performance, custom-UI social deduction game focused on smooth 60 FPS animations and optimized memory management. **[Check it live](https://imposter-psi-rouge.vercel.app/)** 🚀
 
